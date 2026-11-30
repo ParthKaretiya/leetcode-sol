@@ -1,4 +1,4 @@
-// Last updated: 02/06/2026, 23:23:00
+// Last updated: 30/11/2026, 16:32:11
 1class Solution {
 2public:
 3    int maxSubArray(vector<int>& nums) {
