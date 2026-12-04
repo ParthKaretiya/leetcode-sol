@@ -1,4 +1,4 @@
-// Last updated: 02/06/2026, 11:26:10
+// Last updated: 04/12/2026, 13:48:52
 1class Solution {
 2public:
 3    vector<int> dailyTemperatures(vector<int>& temperatures) {
@@ -11,18 +11,17 @@
 10
 11        for(int i = 0; i < n; i++) {
 12
-13            while(!st.empty() &&
-14                  temperatures[i] > temperatures[st.top()]) {
-15
-16                int idx = st.top();
-17                st.pop();
-18
-19                ans[idx] = i - idx;
-20            }
-21
-22            st.push(i);
-23        }
-24
-25        return ans;
-26    }
-27};
+13            while(!st.empty() && temperatures[i] > temperatures[st.top()]) {
+14
+15                int idx = st.top();
+16                st.pop();
+17
+18                ans[idx] = i - idx;
+19            }
+20
+21            st.push(i);
+22        }
+23
+24        return ans;
+25    }
+26};
