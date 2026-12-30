@@ -1,4 +1,4 @@
-// Last updated: 20/05/2026, 17:30:12
+// Last updated: 12/30/2026, 7:58:10 PM
 1class Solution {
 2public:
 3    int numberOfSteps(int num) {
